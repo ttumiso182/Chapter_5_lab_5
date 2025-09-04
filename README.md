@@ -10,6 +10,7 @@ This tutorial explores Principal Component Analysis (PCA), Linear Discriminant A
 
 # Part 1: Principal Component Analysis (PCA)
 ## 1.1 Load and Preprocess Wine Dataset
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
